@@ -7,3 +7,4 @@ and then copy and paste the URL into the software and press enter.
 ![Search Example](https://github.com/PooyaAlamirpour/ArxivDownloader/blob/master/Screenshots/Search%20Example.png)
 
 The software starts to get data from Arxiv.org. It will show the number of results which is related to query search. If it is ok, press the Download button for downloading all the searched articles.
+For downloading the released version, go to [this](https://github.com/PooyaAlamirpour/ArxivDownloader/releases) page.
