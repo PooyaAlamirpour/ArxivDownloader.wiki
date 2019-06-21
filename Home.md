@@ -6,5 +6,5 @@ Using this software is very easy. Just go to [ARXIV.org](https://arxiv.org) and 
 and then copy and paste the URL into the software and press enter.
 ![Search Example](https://github.com/PooyaAlamirpour/ArxivDownloader/blob/master/Screenshots/Search%20Example.png)
 
-The software starts to get data from Arxiv.org. It will show the number of results which is related to query search. If it is ok, press the Download button for downloading all the searched articles.
+The software starts to get data from Arxiv.org. It will show the number of results which is related to query search. If it is ok, press the Download button for downloading all the searched articles. During downloading the articles, if there would be an error, the related link will be saved for future downloading and will be shown as the remained articles. So just click on the download button again for achieving the remained articles. 
 For downloading the released version, go to [this](https://github.com/PooyaAlamirpour/ArxivDownloader/releases) page.
